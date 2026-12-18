@@ -29,6 +29,5 @@ This Flight Reservation System is a C++ console application that allows users to
 ## Author
 Nibtahil Sohail
 Khansa Jamal
-Abdullah Tahir
-Malahim Haider
+
 
